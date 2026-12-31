@@ -13,48 +13,65 @@
     <meta property="og:description" content="A local Flask-based Windows remote control dashboard.">
     <meta property="og:type" content="article">
 
-    <!-- Google Fonts: Space Grotesk (Headings), DM Sans (Body), JetBrains Mono (Tech/Meta) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#F9FAF7" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
 
-    <!-- Stylesheet -->
+    <link rel="canonical" href="https://gva.dpdns.org/projects/rock/">
+
+    <!-- Icons -->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+    <meta property="og:site_name" content="GVA — Jeevanantham K">
+    <meta property="og:url" content="https://gva.dpdns.org/projects/rock/">
+    <meta property="og:image" content="https://gva.dpdns.org/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="GVA portfolio card — Jeevanantham K, AI and Data Science student and builder">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://gva.dpdns.org/og-image.png">
+
+    <script src="/js/theme.js"></script>
+    <script src="/js/navigation.js" defer></script>
+    <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/css/style.css">
 </head>
 
 <body>
 
+    <a class="skip-link" href="#mainContent">Skip to content</a>
+
     <!-- ================= SITE HEADER ================= -->
     <header class="site-header" id="header">
         <div class="container">
-            <nav aria-label="Main Navigation">
-                <a href="/" class="logo" id="siteLogo">
-                    GVA<span class="logo-dot">_</span>
-                    <span class="logo-tag">/ JEEVAA</span>
-                </a>
+            <nav aria-label="Main">
+                <a href="/" class="logo" id="siteLogo" aria-label="GVA home">GVA<span class="logo-dot">_</span></a>
 
+                <button class="icon-button menu-toggle" id="menuToggle" type="button" hidden
+                        aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">
+                    <svg class="icon menu-open" aria-hidden="true"><use href="/images/icons.svg#menu"/></svg>
+                    <svg class="icon menu-close" aria-hidden="true"><use href="/images/icons.svg#close"/></svg>
+                </button>
                 <ul class="nav-links" id="navLinks">
-                    <li><a href="/">Home</a></li>
-                    <li><a href="/#about">About</a></li>
-                    <li><a href="/projects/" class="active">Projects</a></li>
-                    <li>
-                        <a href="https://github.com/gvaa404/ROCK" target="_blank" rel="noopener noreferrer">
-                            GitHub ↗
-                        </a>
-                    </li>
+                    <li><a href="/" id="navHome">Home</a></li>
+                    <li><a href="/projects/" id="navProjects" aria-current="location">Projects</a></li>
+                    <li><a href="/#about" id="navAbout">About</a></li>
+                    <li><a href="/#education" id="navEducation">Education</a></li>
+                    <li><a href="/#experience" id="navExperience">Experience</a></li>
+                    <li><a href="/#stack" id="navStack">Stack</a></li>
+                    <li><a href="/#learning" id="navLearning">Learning</a></li>
+                    <li><a href="/#connect" id="navConnect">Connect</a></li>
                 </ul>
-
-                <div class="nav-actions">
-                    <button class="theme-toggle" id="themeToggle" aria-label="Switch theme">
-                        <span class="theme-icon">☾</span>
-                        <span class="theme-text">Dark</span>
-                    </button>
-                </div>
+                <button class="icon-button theme-toggle" id="themeToggle" type="button" hidden aria-label="Switch theme">
+                    <svg class="icon moon" aria-hidden="true"><use href="/images/icons.svg#moon"/></svg>
+                    <svg class="icon sun" aria-hidden="true"><use href="/images/icons.svg#sun"/></svg>
+                </button>
             </nav>
         </div>
     </header>
 
-    <main id="mainContent">
+    <main id="mainContent" tabindex="-1">
 
         <!-- ================= PROJECT HEADER ================= -->
         <section class="page-header-block" id="projectHeader">
@@ -63,9 +80,9 @@
                     ← All Projects
                 </a>
 
-                <div style="margin-bottom: 8px;">
+                <div class="case-meta">
                     <span class="project-num-badge">02 // SYSTEM &amp; AUTOMATION</span>
-                    <span class="project-status-tag completed" style="margin-left: 10px;">● COMPLETED</span>
+                    <span class="project-status-tag completed">● COMPLETED</span>
                 </div>
 
                 <h1 class="page-title">
@@ -73,7 +90,7 @@
                 </h1>
 
                 <p class="page-desc">
-                    A local Flask-based remote control dashboard that lets you control a Windows laptop from a smartphone or secondary device on the same local network using native Python automation libraries.
+                    I built a browser dashboard that turns my phone into a remote for my Windows laptop. Flask receives commands over the local network and Python handles the desktop controls.
                 </p>
 
                 <div class="spec-grid" id="projectSpecs">
@@ -87,7 +104,7 @@
                     </div>
                     <div class="spec-cell">
                         <span class="spec-cell-label">Security</span>
-                        <span class="spec-cell-value">Tokens &amp; CSRF Validation</span>
+                        <span class="spec-cell-value">Password protection</span>
                     </div>
                     <div class="spec-cell">
                         <span class="spec-cell-label">Repository</span>
@@ -95,7 +112,7 @@
                     </div>
                 </div>
 
-                <div class="hero-actions" style="margin-top: 16px;">
+                <div class="hero-actions">
                     <a href="https://github.com/gvaa404/ROCK" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="btnSource">
                         View Repository on GitHub ↗
                     </a>
@@ -122,7 +139,7 @@
                                 <span class="feature-tile-num">01 // DESKTOP AUTOMATION</span>
                                 <h3 class="feature-tile-title">Mouse &amp; Keyboard Control</h3>
                                 <p class="feature-tile-desc">
-                                    Real-time cursor movement, text typing, Windows hotkey dispatching, and on-demand desktop screenshot streaming over local HTTP.
+                                    Move the cursor, type text, send Windows shortcuts, and request a screenshot from the dashboard.
                                 </p>
                             </div>
 
@@ -130,7 +147,7 @@
                                 <span class="feature-tile-num">02 // MEDIA SUBSYSTEM</span>
                                 <h3 class="feature-tile-title">Playback &amp; Volume Hotkeys</h3>
                                 <p class="feature-tile-desc">
-                                    Direct integration for Spotify, VLC and YouTube media control (play, pause, track skip, scrubbing, and volume modulation).
+                                    Pause or resume playback, skip tracks, and adjust the volume. The dashboard includes controls for VLC and YouTube.
                                 </p>
                             </div>
 
@@ -146,7 +163,7 @@
                                 <span class="feature-tile-num">04 // SYSTEM UTILITIES</span>
                                 <h3 class="feature-tile-title">Diagnostics &amp; File Sharing</h3>
                                 <p class="feature-tile-desc">
-                                    CPU/battery telemetry monitoring, bidirectional clipboard sharing, scratchpad notes, and sandboxed RockShare directory access.
+                                    Check CPU and battery status, share clipboard text, jot down notes, and exchange files through the RockShare folder.
                                 </p>
                             </div>
                         </div>
@@ -166,7 +183,7 @@
                     </aside>
 
                     <div class="section-body">
-                        <div class="stack-badges-wrap" style="gap: 8px;">
+                        <div class="stack-badges-wrap">
                             <span class="stack-badge">Python 3</span>
                             <span class="stack-badge">Flask</span>
                             <span class="stack-badge">PyAutoGUI</span>
@@ -194,10 +211,10 @@
                     <div class="section-body">
                         <div class="prose-text">
                             <p>
-                                Because ROCK exposes system control capabilities over a local network, security was a primary design consideration:
+                                The dashboard can send keystrokes and open apps on my laptop. I built it for use on a trusted local network and added a password prompt for access.
                             </p>
                             <p>
-                                Authentication tokens protect dashboard access, destructive endpoints require CSRF verification, file operations are sandboxed to a single dedicated folder to prevent unauthorized directory traversal, and app launching uses an explicit allow-list rather than arbitrary command execution.
+                                I limited file transfers to the RockShare folder and restricted the launcher to a list of approved applications.
                             </p>
                         </div>
                     </div>
@@ -212,17 +229,16 @@
                     <aside class="section-aside">
                         <span class="section-num-tag">04 / TAKEAWAYS</span>
                         <h2 class="section-main-title">What I Learned</h2>
-                        <p class="section-summary-text">Key engineering insights gained from this build.</p>
                     </aside>
 
                     <div class="section-body">
                         <div class="prose-text">
                             <p>
-                                ROCK was a hands-on exercise in connecting mobile web interfaces with desktop operating system APIs, handling state and synchronization across devices, process monitoring with <code>psutil</code>, and designing simple RESTful endpoints for fast client response times.
+                                I learned to translate taps on a phone into desktop actions with PyAutoGUI and return system information with <code>psutil</code>. Keeping the phone and laptop in sync meant deciding which state the browser needed after each action.
                             </p>
                         </div>
 
-                        <div class="hero-actions" style="margin-top: 24px;">
+                        <div class="hero-actions">
                             <a href="https://github.com/gvaa404/ROCK" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                                 GitHub Repository ↗
                             </a>
@@ -251,8 +267,6 @@
             </div>
         </div>
     </footer>
-
-    <script src="/js/theme.js"></script>
 </body>
 
 </html>

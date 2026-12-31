@@ -5,7 +5,7 @@ AI & Data Science Student · Engineer · Developer · Builder
 
 🌐 **Live Website:** https://gva.dpdns.org/
 💻 **GitHub:** https://github.com/gvaa404
-🔗 **LinkedIn:** https://www.linkedin.com/in/jeevanantham-k/
+🔗 **LinkedIn:** https://www.linkedin.com/in/jeevanantham-k-489a9932a/
 
 ---
 
@@ -51,19 +51,19 @@ I prefer learning through experimentation and turning ideas into working systems
 
 ### GVA Downloader
 
-A Python and Flask-based media downloader with a browser interface.
+A portable Python terminal app for audio, video, and playlist downloads.
 
 **Technologies:**
 
-`Python` `Flask` `yt-dlp` `HTML/CSS/JavaScript`
+`Python` `yt-dlp` `Rich` `FFmpeg`
 
 Features include:
 
 * Video and audio downloading
 * Resolution and format selection
 * Organized file saving
-* Browser-based interface
-* Error handling and multiple project versions
+* Batch downloads and playlist selection
+* Searchable download history
 
 ---
 
@@ -178,6 +178,21 @@ Academic and personal implementations covering topics such as:
 
 ---
 
+## Replacing the profile picture
+
+Replace [public/images/profile.jpg](public/images/profile.jpg) with a JPEG of your photo. Keep the filename and extension exactly as shown. A square photo around 900 × 900 pixels works well. The frame crops other aspect ratios automatically. Adjust `object-position` in `.portrait-frame img` in [style.css](public/css/style.css) to change the crop.
+
+<details>
+<summary>Placeholder artwork and credits</summary>
+
+The illustrated placeholder was created with the built-in image generator using this prompt.
+
+> Square pixel art avatar for a developer portfolio. A young adult with tousled black hair, dark over-ear headphones and a forest green hoodie, seen from behind, facing slightly left toward misty mountains in South India. Head and shoulders fill the center, face hidden. Layered emerald hills, a few tiny birds, pale mint sky, ivory sun and pixel clouds. Crisp 16-bit pixels, limited green palette, strong silhouette, serene morning light. Full bleed, no text or borders.
+
+The GitHub and LinkedIn marks come from [Simple Icons](https://simpleicons.org/). The site serves DM Sans, JetBrains Mono, and Space Grotesk locally. Their licenses are in [public/fonts](public/fonts/).
+
+</details>
+
 ## Running Locally
 
 ### Prerequisites
@@ -200,21 +215,9 @@ cd gva-site
 npm install
 ```
 
-### 3. Configure environment variables
+### 3. Start the development server
 
-Create a `.env` or `.env.local` file when required by your local setup.
-
-The repository provides `.env.example` as a reference.
-
-Example:
-
-```env
-PORT=3000
-```
-
-The current project configuration uses port `3000` by default.
-
-### 4. Start the development server
+The server defaults to port 3000. To change it, set the `PORT` environment variable before starting the server.
 
 ```bash
 npm run dev
@@ -335,7 +338,7 @@ GitHub:
 https://github.com/gvaa404
 
 LinkedIn:
-https://www.linkedin.com/in/jeevanantham-k/
+https://www.linkedin.com/in/jeevanantham-k-489a9932a/
 
 Website:
 https://gva.dpdns.org/

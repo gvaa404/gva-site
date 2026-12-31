@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" shape-rendering="crispEdges">
+    <!-- Pixel monitor -->
+    <path fill="#26486a" opacity=".22" d="M5 34h30v2H5z"/>
+    <path fill="#182939" d="M2 6h30v2h2v19h-2v2H21v2h4v3H9v-3h4v-2H2v-2H0V8h2z"/>
+    <path fill="#b9cde2" d="M2 8h30v19H2zM15 29h4v2h-4zM11 31h12v1H11z"/>
+    <path fill="#fcffff" d="M2 8h30v1H3v18H2z"/>
+    <path fill="#1b354f" d="M4 10h26v14H4z"/>
+    <path fill="#487ecf" d="M5 11h24v12H5z"/>
+    <path fill="#8bbfff" d="M5 11h18v2h-3v2h-3v2h-3v2h-3v2H8v2H5z"/>
+    <path fill="#182939" d="M16 25h3v1h-3zM10 13h2v2h2v2h2v2h-2v2h-2v-2h-2z"/>
+    <path fill="white" d="M11 15h1v1h1v1h1v1h-2v-1h-1z"/>
+    <!-- Remote and Wi-Fi -->
+    <path fill="#182939" d="M26 15h11v2h2v17h-2v2H26v-2h-2V17h2z"/>
+    <path fill="#a1b3d1" d="M26 17h11v17H26z"/>
+    <path fill="#182939" d="M27 18h9v13h-9zM30 32h3v1h-3z"/>
+    <path fill="#79d9ab" d="M28 19h7v11h-7z"/>
+    <path fill="#d1fbe9" d="M28 19h7v2h-2v2h-2v2h-3z"/>
+    <path fill="#274d81" d="M27 1h9v1h2v2h-3V3h-7v1h-3V2h2zM29 5h5v1h2v2h-3V7h-3v1h-3V6h2zM30 10h3v2h-3z"/>
+</svg>

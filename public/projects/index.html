@@ -6,65 +6,84 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Projects Archive | Jeevanantham K (GVA)</title>
-    <meta name="description" content="Chronological archive of software applications, automation tools, AI experiments and engineering systems built by Jeevanantham K.">
+    <meta name="description" content="Project archive of software applications, automation tools, AI experiments and engineering systems built by Jeevanantham K.">
 
     <!-- Open Graph / Meta -->
     <meta property="og:title" content="Projects Archive | Jeevanantham K (GVA)">
-    <meta property="og:description" content="Chronological archive of software applications, automation tools, AI experiments and engineering systems.">
+    <meta property="og:description" content="Project archive of software applications, automation tools, AI experiments and engineering systems.">
     <meta property="og:type" content="website">
 
-    <!-- Google Fonts: Space Grotesk (Headings), DM Sans (Body), JetBrains Mono (Tech/Meta) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#F9FAF7" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
 
-    <!-- Stylesheet -->
+    <link rel="canonical" href="https://gva.dpdns.org/projects/">
+
+    <!-- Icons -->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+    <meta property="og:site_name" content="GVA — Jeevanantham K">
+    <meta property="og:url" content="https://gva.dpdns.org/projects/">
+    <meta property="og:image" content="https://gva.dpdns.org/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="GVA portfolio card — Jeevanantham K, AI and Data Science student and builder">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://gva.dpdns.org/og-image.png">
+
+    <script src="/js/theme.js"></script>
+    <script src="/js/navigation.js" defer></script>
+    <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/css/style.css">
 </head>
 
 <body>
 
+    <a class="skip-link" href="#mainContent">Skip to content</a>
+
     <!-- ================= SITE HEADER ================= -->
     <header class="site-header" id="header">
         <div class="container">
-            <nav aria-label="Main Navigation">
-                <a href="/" class="logo" id="siteLogo">
-                    GVA<span class="logo-dot">_</span>
-                    <span class="logo-tag">/ JEEVAA</span>
-                </a>
+            <nav aria-label="Main">
+                <a href="/" class="logo" id="siteLogo" aria-label="GVA home">GVA<span class="logo-dot">_</span></a>
 
+                <button class="icon-button menu-toggle" id="menuToggle" type="button" hidden
+                        aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">
+                    <svg class="icon menu-open" aria-hidden="true"><use href="/images/icons.svg#menu"/></svg>
+                    <svg class="icon menu-close" aria-hidden="true"><use href="/images/icons.svg#close"/></svg>
+                </button>
                 <ul class="nav-links" id="navLinks">
-                    <li><a href="/">Home</a></li>
-                    <li><a href="/#about">About</a></li>
-                    <li><a href="/#education">Education</a></li>
-                    <li><a href="/#stack">Stack</a></li>
-                    <li><a href="/projects/" class="active">Projects</a></li>
-                    <li><a href="/#connect">Connect</a></li>
+                    <li><a href="/" id="navHome">Home</a></li>
+                    <li><a href="/projects/" id="navProjects" aria-current="page">Projects</a></li>
+                    <li><a href="/#about" id="navAbout">About</a></li>
+                    <li><a href="/#education" id="navEducation">Education</a></li>
+                    <li><a href="/#experience" id="navExperience">Experience</a></li>
+                    <li><a href="/#stack" id="navStack">Stack</a></li>
+                    <li><a href="/#learning" id="navLearning">Learning</a></li>
+                    <li><a href="/#connect" id="navConnect">Connect</a></li>
                 </ul>
-
-                <div class="nav-actions">
-                    <button class="theme-toggle" id="themeToggle" aria-label="Switch theme">
-                        <span class="theme-icon">☾</span>
-                        <span class="theme-text">Dark</span>
-                    </button>
-                </div>
+                <button class="icon-button theme-toggle" id="themeToggle" type="button" hidden aria-label="Switch theme">
+                    <svg class="icon moon" aria-hidden="true"><use href="/images/icons.svg#moon"/></svg>
+                    <svg class="icon sun" aria-hidden="true"><use href="/images/icons.svg#sun"/></svg>
+                </button>
             </nav>
         </div>
     </header>
 
-    <main id="mainContent">
+    <main id="mainContent" tabindex="-1">
 
         <!-- ================= PAGE HEADER ================= -->
         <section class="page-header-block" id="archiveHeader">
             <div class="container">
-                <a href="/" class="back-crumb" id="backLink">
+                <a href="/#projects" class="back-crumb" id="backLink">
                     ← Back to Portfolio
                 </a>
                 <h1 class="page-title">
-                    PROJECT ARCHIVE
+                    Project archive
                 </h1>
                 <p class="page-desc">
-                    A technical index of software applications, automation tools, machine learning experiments, and engineering systems built while exploring computer science and AI.
+                    My software projects, engineering concepts, and machine learning experiments. The two completed tools include case studies and source code.
                 </p>
             </div>
         </section>
@@ -84,16 +103,16 @@
                             <a href="/projects/gva-downloader/">GVA Downloader</a>
                         </h2>
                         <div class="project-tech-line">
-                            PYTHON · FLASK · YT-DLP · HTML/CSS/JS · GIT
+                            PYTHON · YT-DLP · RICH · FFMPEG
                         </div>
                         <p class="project-desc-text">
-                            A Python and Flask media downloader application featuring a browser interface, custom video/audio resolution choices, output directory sorting, and iterative improvements (V1 → V2).
+                            A portable terminal app for downloading audio and video. Choose a format, queue a batch of links, or save selected items from a playlist.
                         </p>
                         <div class="project-action-links">
-                            <a href="/projects/gva-downloader/" class="project-action-btn primary">
+                            <a href="/projects/gva-downloader/" class="project-action-btn primary" aria-label="Case study for GVA Downloader">
                                 Case Study →
                             </a>
-                            <a href="https://github.com/gvaa404/GVA_DOWNLOADER" target="_blank" rel="noopener noreferrer" class="project-action-btn">
+                            <a href="https://github.com/gvaa404/GVA_DOWNLOADER" target="_blank" rel="noopener noreferrer" class="project-action-btn" aria-label="GitHub repo for GVA Downloader">
                                 GitHub Repo ↗
                             </a>
                         </div>
@@ -112,13 +131,13 @@
                             PYTHON · FLASK · PYAUTOGUI · REST API · WINDOWS OS
                         </div>
                         <p class="project-desc-text">
-                            A local Flask remote controller allowing users to control a Windows laptop from another mobile or desktop browser on the same Wi-Fi network with mouse/keyboard actions, media hotkeys, and sandboxed storage.
+                            A phone or second computer becomes a remote for a Windows laptop on the same Wi-Fi network. It supports typing, mouse controls, media shortcuts, and file sharing.
                         </p>
                         <div class="project-action-links">
-                            <a href="/projects/rock/" class="project-action-btn primary">
+                            <a href="/projects/rock/" class="project-action-btn primary" aria-label="Case study for ROCK">
                                 Case Study →
                             </a>
-                            <a href="https://github.com/gvaa404/ROCK" target="_blank" rel="noopener noreferrer" class="project-action-btn">
+                            <a href="https://github.com/gvaa404/ROCK" target="_blank" rel="noopener noreferrer" class="project-action-btn" aria-label="GitHub repo for ROCK">
                                 GitHub Repo ↗
                             </a>
                         </div>
@@ -157,7 +176,7 @@
                             HTML5 · CSS3 · JAVASCRIPT · RESPONSIVE WEB
                         </div>
                         <p class="project-desc-text">
-                            A web platform concept connecting homeowners with local appliance repair technicians through organized directories and inquiry workflows.
+                            A directory where homeowners could find a local technician by appliance type and request a repair.
                         </p>
                         <div class="project-action-links">
                             <span class="tag-mini">Web Design Concept</span>
@@ -183,27 +202,9 @@
                             <span class="tag-mini">Academic Coursework &amp; Personal Lab</span>
                         </div>
                     </article>
-
-                    <!-- 06: UPCOMING -->
-                    <article class="project-technical-row" id="archUpcoming" style="opacity: 0.75;">
-                        <div class="project-header-meta">
-                            <span class="project-num-badge">06 // IN DEVELOPMENT</span>
-                            <span class="project-status-tag building">● IN PROGRESS</span>
-                        </div>
-                        <h2 class="project-title" style="font-style: italic; color: var(--text-muted);">
-                            Next System Build...
-                        </h2>
-                        <div class="project-tech-line">
-                            AI · AUTOMATION · EMBEDDED · OPEN SOURCE
-                        </div>
-                        <p class="project-desc-text">
-                            Active experimental builds will be documented and published here as they are designed, coded and tested.
-                        </p>
-                    </article>
-
                 </div>
 
-                <div style="margin-top: 36px;">
+                <div class="archive-actions">
                     <a href="/" class="btn btn-outline" id="btnBackToHome">
                         ← Back to Home Portfolio
                     </a>
@@ -227,8 +228,6 @@
             </div>
         </div>
     </footer>
-
-    <script src="/js/theme.js"></script>
 </body>
 
 </html>

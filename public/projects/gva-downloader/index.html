@@ -6,55 +6,72 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>GVA Downloader — Project Note | Jeevanantham K (GVA)</title>
-    <meta name="description" content="GVA Downloader — A Python and Flask media downloader application built by Jeevanantham K (GVA).">
+    <meta name="description" content="GVA Downloader is a portable Python terminal app by Jeevanantham K for audio, video, and playlist downloads.">
 
     <!-- Open Graph / Meta -->
     <meta property="og:title" content="GVA Downloader — Project Note | GVA">
-    <meta property="og:description" content="A Python and Flask media downloader application with format selection and web UI.">
+    <meta property="og:description" content="A Python terminal app for audio, video, and playlist downloads, built with yt-dlp, Rich, and FFmpeg.">
     <meta property="og:type" content="article">
 
-    <!-- Google Fonts: Space Grotesk (Headings), DM Sans (Body), JetBrains Mono (Tech/Meta) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#F9FAF7" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
 
-    <!-- Stylesheet -->
+    <link rel="canonical" href="https://gva.dpdns.org/projects/gva-downloader/">
+
+    <!-- Icons -->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+    <meta property="og:site_name" content="GVA — Jeevanantham K">
+    <meta property="og:url" content="https://gva.dpdns.org/projects/gva-downloader/">
+    <meta property="og:image" content="https://gva.dpdns.org/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="GVA portfolio card — Jeevanantham K, AI and Data Science student and builder">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://gva.dpdns.org/og-image.png">
+
+    <script src="/js/theme.js"></script>
+    <script src="/js/navigation.js" defer></script>
+    <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/css/style.css">
 </head>
 
 <body>
 
+    <a class="skip-link" href="#mainContent">Skip to content</a>
+
     <!-- ================= SITE HEADER ================= -->
     <header class="site-header" id="header">
         <div class="container">
-            <nav aria-label="Main Navigation">
-                <a href="/" class="logo" id="siteLogo">
-                    GVA<span class="logo-dot">_</span>
-                    <span class="logo-tag">/ JEEVAA</span>
-                </a>
+            <nav aria-label="Main">
+                <a href="/" class="logo" id="siteLogo" aria-label="GVA home">GVA<span class="logo-dot">_</span></a>
 
+                <button class="icon-button menu-toggle" id="menuToggle" type="button" hidden
+                        aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">
+                    <svg class="icon menu-open" aria-hidden="true"><use href="/images/icons.svg#menu"/></svg>
+                    <svg class="icon menu-close" aria-hidden="true"><use href="/images/icons.svg#close"/></svg>
+                </button>
                 <ul class="nav-links" id="navLinks">
-                    <li><a href="/">Home</a></li>
-                    <li><a href="/#about">About</a></li>
-                    <li><a href="/projects/" class="active">Projects</a></li>
-                    <li>
-                        <a href="https://github.com/gvaa404/GVA_DOWNLOADER" target="_blank" rel="noopener noreferrer">
-                            GitHub ↗
-                        </a>
-                    </li>
+                    <li><a href="/" id="navHome">Home</a></li>
+                    <li><a href="/projects/" id="navProjects" aria-current="location">Projects</a></li>
+                    <li><a href="/#about" id="navAbout">About</a></li>
+                    <li><a href="/#education" id="navEducation">Education</a></li>
+                    <li><a href="/#experience" id="navExperience">Experience</a></li>
+                    <li><a href="/#stack" id="navStack">Stack</a></li>
+                    <li><a href="/#learning" id="navLearning">Learning</a></li>
+                    <li><a href="/#connect" id="navConnect">Connect</a></li>
                 </ul>
-
-                <div class="nav-actions">
-                    <button class="theme-toggle" id="themeToggle" aria-label="Switch theme">
-                        <span class="theme-icon">☾</span>
-                        <span class="theme-text">Dark</span>
-                    </button>
-                </div>
+                <button class="icon-button theme-toggle" id="themeToggle" type="button" hidden aria-label="Switch theme">
+                    <svg class="icon moon" aria-hidden="true"><use href="/images/icons.svg#moon"/></svg>
+                    <svg class="icon sun" aria-hidden="true"><use href="/images/icons.svg#sun"/></svg>
+                </button>
             </nav>
         </div>
     </header>
 
-    <main id="mainContent">
+    <main id="mainContent" tabindex="-1">
 
         <!-- ================= PROJECT HEADER ================= -->
         <section class="page-header-block" id="projectHeader">
@@ -63,9 +80,9 @@
                     ← All Projects
                 </a>
 
-                <div style="margin-bottom: 8px;">
+                <div class="case-meta">
                     <span class="project-num-badge">01 // SOFTWARE APPLICATION</span>
-                    <span class="project-status-tag completed" style="margin-left: 10px;">● COMPLETED (V1 → V2)</span>
+                    <span class="project-status-tag completed">● RELEASED</span>
                 </div>
 
                 <h1 class="page-title">
@@ -73,21 +90,21 @@
                 </h1>
 
                 <p class="page-desc">
-                    A Python + Flask media downloader with a browser-based user interface, built to explore backend subprocess pipelines, stream extraction with yt-dlp, and user-facing application structure.
+                    GVA Downloader lets me choose a format, queue multiple links, and track downloads from a terminal. It runs on Windows, macOS, Linux, and Android through Termux.
                 </p>
 
                 <div class="spec-grid" id="projectSpecs">
                     <div class="spec-cell">
                         <span class="spec-cell-label">Stack</span>
-                        <span class="spec-cell-value">Python / Flask / yt-dlp</span>
+                        <span class="spec-cell-value">Python / yt-dlp / FFmpeg</span>
                     </div>
                     <div class="spec-cell">
-                        <span class="spec-cell-label">Frontend</span>
-                        <span class="spec-cell-value">HTML5, CSS3, JavaScript</span>
+                        <span class="spec-cell-label">Interface</span>
+                        <span class="spec-cell-value">Terminal (Rich)</span>
                     </div>
                     <div class="spec-cell">
-                        <span class="spec-cell-label">Type</span>
-                        <span class="spec-cell-value">Local Web Application</span>
+                        <span class="spec-cell-label">Inputs</span>
+                        <span class="spec-cell-value">URLs, playlists, text files</span>
                     </div>
                     <div class="spec-cell">
                         <span class="spec-cell-label">Repository</span>
@@ -95,7 +112,7 @@
                     </div>
                 </div>
 
-                <div class="hero-actions" style="margin-top: 16px;">
+                <div class="hero-actions">
                     <a href="https://github.com/gvaa404/GVA_DOWNLOADER" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="btnSource">
                         View Source on GitHub ↗
                     </a>
@@ -112,17 +129,17 @@
                 <div class="section-grid">
                     <aside class="section-aside">
                         <span class="section-num-tag">01 / OVERVIEW</span>
-                        <h2 class="section-main-title">Motivation &amp; Goals</h2>
-                        <p class="section-summary-text">Why I built this tool and what technical problems it addressed.</p>
+                        <h2 class="section-main-title">Why I built it</h2>
+                        <p class="section-summary-text">Choosing a format and managing a queue.</p>
                     </aside>
 
                     <div class="section-body">
                         <div class="prose-text">
                             <p>
-                                GVA Downloader started as a practical software project to understand how a command-line script evolves into a complete, usable desktop web tool.
+                                I wanted to choose the right quality for each download without looking up command-line options. GVA Downloader lists the formats available for a given link and lets me choose one.
                             </p>
                             <p>
-                                The objective was to provide flexible video and audio quality selection, structured output folders, clear progress and error feedback, and a clean local web UI without heavy third-party framework overhead.
+                                For a playlist, I can select a range of items. For unrelated links, I can paste them together or load a text file. The download history helps me find the files later.
                             </p>
                         </div>
                     </div>
@@ -136,18 +153,17 @@
                 <div class="section-grid">
                     <aside class="section-aside">
                         <span class="section-num-tag">02 / TECH STACK</span>
-                        <h2 class="section-main-title">Implementation</h2>
-                        <p class="section-summary-text">Libraries, runtimes and developer tools used.</p>
+                        <h2 class="section-main-title">Tools I used</h2>
+                        <p class="section-summary-text">How the app handles each download.</p>
                     </aside>
 
                     <div class="section-body">
-                        <div class="stack-badges-wrap" style="gap: 8px;">
+                        <p class="prose-text">Python coordinates the download. Rich displays the menu, yt-dlp retrieves the available streams, and FFmpeg merges audio and video or converts the audio format.</p>
+                        <div class="stack-badges-wrap">
                             <span class="stack-badge">Python 3</span>
-                            <span class="stack-badge">Flask</span>
                             <span class="stack-badge">yt-dlp</span>
-                            <span class="stack-badge">HTML5</span>
-                            <span class="stack-badge">CSS3</span>
-                            <span class="stack-badge">JavaScript</span>
+                            <span class="stack-badge">Rich</span>
+                            <span class="stack-badge">FFmpeg</span>
                             <span class="stack-badge">Git &amp; GitHub</span>
                         </div>
                     </div>
@@ -161,25 +177,25 @@
                 <div class="section-grid">
                     <aside class="section-aside">
                         <span class="section-num-tag">03 / EVOLUTION</span>
-                        <h2 class="section-main-title">V1 → V2 Releases</h2>
-                        <p class="section-summary-text">Iterative architectural and UI improvements across versions.</p>
+                        <h2 class="section-main-title">How it evolved</h2>
+                        <p class="section-summary-text">Two ways to interact with the download engine.</p>
                     </aside>
 
                     <div class="section-body">
                         <div class="version-track-grid">
                             <div class="version-box">
-                                <span class="version-badge">Version 01 · Baseline</span>
-                                <h3 class="version-box-title">Initial Execution Pipeline</h3>
+                                <span class="version-badge">Earlier work</span>
+                                <h3 class="version-box-title">Flask interface</h3>
                                 <p class="version-box-desc">
-                                    Established core Python stream resolution, yt-dlp backend integration, and basic URL fetching routines.
+                                    I used Flask to connect an HTML form to Python. The browser let me select quality settings, organize files, and see errors.
                                 </p>
                             </div>
 
                             <div class="version-box">
-                                <span class="version-badge">Version 02 · Refactored</span>
-                                <h3 class="version-box-title">Modular Structure &amp; UI</h3>
+                                <span class="version-badge">Current release</span>
+                                <h3 class="version-box-title">Portable terminal app</h3>
                                 <p class="version-box-desc">
-                                    Refactored Flask routing, improved format and quality resolution selectors, and added clean error handling with organized download directory management.
+                                    The terminal version keeps settings and history in the app folder and supports batch downloads, playlist ranges, and search.
                                 </p>
                             </div>
                         </div>
@@ -195,17 +211,16 @@
                     <aside class="section-aside">
                         <span class="section-num-tag">04 / TAKEAWAYS</span>
                         <h2 class="section-main-title">What I Learned</h2>
-                        <p class="section-summary-text">Key engineering insights gained from this build.</p>
                     </aside>
 
                     <div class="section-body">
                         <div class="prose-text">
                             <p>
-                                Building GVA Downloader provided hands-on experience in backend request routing, handling subprocess operations safely, structuring Python modules for iterative maintenance, and using Git for version tracking across distinct software releases.
+                                I learned to separate the steps that fetch media, choose a format, and save the result. That makes it easier to change the interface and to tell the user which step failed.
                             </p>
                         </div>
 
-                        <div class="hero-actions" style="margin-top: 24px;">
+                        <div class="hero-actions">
                             <a href="https://github.com/gvaa404/GVA_DOWNLOADER" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
                                 GitHub Repository ↗
                             </a>
@@ -234,8 +249,6 @@
             </div>
         </div>
     </footer>
-
-    <script src="/js/theme.js"></script>
 </body>
 
 </html>

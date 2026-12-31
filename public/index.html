@@ -6,169 +6,208 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Jeevanantham K | AI &amp; Data Science Student · Builder · Portfolio</title>
-    <meta name="description" content="Jeevanantham K — B.Tech Artificial Intelligence &amp; Data Science student at Kumaraguru College of Technology. Building software, exploring automation, AI experiments and engineering systems.">
+    <meta name="description" content="Jeevanantham K — B.Tech AI &amp; Data Science student at Kumaraguru College of Technology. Software, automation and AI experiments.">
+
+    <meta name="theme-color" content="#F9FAF7" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+
+    <link rel="canonical" href="https://gva.dpdns.org/">
+
+    <!-- Icons -->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
     <!-- Open Graph / Meta -->
+    <meta property="og:site_name" content="GVA — Jeevanantham K">
     <meta property="og:title" content="Jeevanantham K | AI &amp; Data Science Student · Builder">
     <meta property="og:description" content="AI &amp; Data Science student at Kumaraguru College of Technology. Engineering projects, Python systems, automation and AI experiments.">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gva.dpdns.org/">
+    <meta property="og:image" content="https://gva.dpdns.org/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="GVA portfolio card — Jeevanantham K, AI and Data Science student and builder">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jeevanantham K | AI &amp; Data Science Student · Builder">
+    <meta name="twitter:description" content="AI &amp; Data Science student at Kumaraguru College of Technology. Software, automation and AI experiments.">
+    <meta name="twitter:image" content="https://gva.dpdns.org/og-image.png">
 
-    <!-- Google Fonts: Space Grotesk (Headings), DM Sans (Body), JetBrains Mono (Tech/Meta) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Stylesheet -->
+    <script src="/js/theme.js"></script>
+    <script src="/js/navigation.js" defer></script>
+    <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/css/style.css">
+
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Jeevanantham K",
+            "alternateName": "GVA",
+            "url": "https://gva.dpdns.org/",
+            "image": "https://gva.dpdns.org/images/profile.jpg",
+            "jobTitle": "AI & Data Science Student",
+            "description": "B.Tech Artificial Intelligence & Data Science student at Kumaraguru College of Technology, building software, automation tools and AI experiments.",
+            "affiliation": {
+                "@type": "CollegeOrUniversity",
+                "name": "Kumaraguru College of Technology"
+            },
+            "sameAs": [
+                "https://github.com/gvaa404",
+                "https://www.linkedin.com/in/jeevanantham-k-489a9932a/"
+            ],
+            "knowsAbout": [
+                "Artificial Intelligence",
+                "Machine Learning",
+                "Data Science",
+                "Python",
+                "Automation",
+                "Embedded Systems"
+            ]
+        }
+    </script>
 </head>
 
 <body>
 
+    <a class="skip-link" href="#mainContent">Skip to content</a>
+
     <!-- ================= SITE HEADER ================= -->
     <header class="site-header" id="header">
         <div class="container">
-            <nav aria-label="Main Navigation">
-                <a href="/" class="logo" id="siteLogo">
-                    GVA<span class="logo-dot">_</span>
-                    <span class="logo-tag">/ JEEVAA</span>
-                </a>
+            <nav aria-label="Main">
+                <a href="/" class="logo" id="siteLogo" aria-label="GVA home">GVA<span class="logo-dot">_</span></a>
 
+                <button class="icon-button menu-toggle" id="menuToggle" type="button" hidden
+                        aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">
+                    <svg class="icon menu-open" aria-hidden="true"><use href="/images/icons.svg#menu"/></svg>
+                    <svg class="icon menu-close" aria-hidden="true"><use href="/images/icons.svg#close"/></svg>
+                </button>
                 <ul class="nav-links" id="navLinks">
+                    <li><a href="#hero" id="navHome">Home</a></li>
+                    <li><a href="#projects" id="navProjects">Projects</a></li>
                     <li><a href="#about" id="navAbout">About</a></li>
                     <li><a href="#education" id="navEducation">Education</a></li>
                     <li><a href="#experience" id="navExperience">Experience</a></li>
                     <li><a href="#stack" id="navStack">Stack</a></li>
-                    <li><a href="#projects" id="navProjects">Projects</a></li>
                     <li><a href="#learning" id="navLearning">Learning</a></li>
                     <li><a href="#connect" id="navConnect">Connect</a></li>
                 </ul>
-
-                <div class="nav-actions">
-                    <button class="theme-toggle" id="themeToggle" aria-label="Switch theme">
-                        <span class="theme-icon">☾</span>
-                        <span class="theme-text">Dark</span>
-                    </button>
-                </div>
+                <button class="icon-button theme-toggle" id="themeToggle" type="button" hidden aria-label="Switch theme">
+                    <svg class="icon moon" aria-hidden="true"><use href="/images/icons.svg#moon"/></svg>
+                    <svg class="icon sun" aria-hidden="true"><use href="/images/icons.svg#sun"/></svg>
+                </button>
             </nav>
         </div>
     </header>
 
-    <!-- ================= TECHNICAL TICKER STRIP ================= -->
-    <div class="tech-ticker-strip" id="techTicker">
-        <div class="container">
-            <div class="ticker-inner">
-                <span class="ticker-item"><span class="ticker-dot"></span> B.TECH AI &amp; DATA SCIENCE @ KCT</span>
-                <span class="ticker-item">PYTHON · C/C++ · FLASK · JS</span>
-                <span class="ticker-item">AUTOMATION · EMBEDDED · AI/ML</span>
-                <span class="ticker-item">STATUS: BUILDING &amp; LEARNING</span>
-            </div>
-        </div>
-    </div>
-
-    <main id="mainContent">
-
-        <!-- ================= HERO SECTION ================= -->
+    <main id="mainContent" tabindex="-1">
         <section class="hero-section" id="hero">
+            <div class="container hero-grid">
+                <div class="hero-intro">
+                    <p class="availability">Open to internships</p>
+                    <h1 class="hero-name" id="heroTitle">Jeevanantham K<span aria-hidden="true">.</span></h1>
+                    <p class="hero-subrole">AI &amp; Data Science Student</p>
+                    <p class="hero-bio">
+                        I study at Kumaraguru College of Technology. I build Python tools, automate everyday tasks,
+                        and experiment with machine learning and embedded systems.
+                    </p>
+                    <div class="hero-actions" id="heroButtons">
+                        <a href="#projects" class="btn btn-primary" id="heroBtnProjects">
+                            View projects <svg class="icon" aria-hidden="true"><use href="/images/icons.svg#down"/></svg>
+                        </a>
+                        <a href="mailto:gvaa.404@gmail.com" class="btn btn-outline" id="heroBtnEmail">
+                            <svg class="icon" aria-hidden="true"><use href="/images/icons.svg#mail"/></svg> Get in touch
+                        </a>
+                        <div class="socials">
+                            <a href="https://github.com/gvaa404" class="icon-button" aria-label="GitHub profile" id="heroBtnGithub" target="_blank" rel="noopener noreferrer">
+                                <svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg>
+                            </a>
+                            <a href="https://www.linkedin.com/in/jeevanantham-k-489a9932a/" class="icon-button" aria-label="LinkedIn profile" id="heroBtnLinkedIn" target="_blank" rel="noopener noreferrer">
+                                <svg class="icon" aria-hidden="true"><use href="/images/icons.svg#linkedin"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <figure class="portrait">
+                    <div class="portrait-frame">
+                        <!-- Replace public/images/profile.jpg with your own square portrait. -->
+                        <img src="/images/profile.jpg" width="900" height="900" alt="Jeevanantham K’s avatar" fetchpriority="high">
+                    </div>
+                    <figcaption><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#pin"/></svg> Coimbatore, India</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section-block featured" id="projects">
             <div class="container">
-                <div class="hero-header-badge" id="heroBadge">
-                    <span>● STUDENT &amp; BUILDER</span>
-                    <span>·</span>
-                    <span>COIMBATORE / MADURAI</span>
+                <div class="featured-heading">
+                    <h2 class="section-main-title"><span class="section-num-tag">01 /</span> Selected projects</h2>
+                    <a class="text-link" href="/projects/">All projects <svg class="icon" aria-hidden="true"><use href="/images/icons.svg#right"/></svg></a>
                 </div>
-
-                <h1 class="hero-name" id="heroTitle">
-                    JEEVANANTHAM K
-                </h1>
-
-                <div class="hero-subrole" id="heroSubrole">
-                    <span>AI &amp; DATA SCIENCE STUDENT</span>
-                    <span class="hero-subrole-sep">•</span>
-                    <span>ENGINEER</span>
-                    <span class="hero-subrole-sep">•</span>
-                    <span>DEVELOPER</span>
-                    <span class="hero-subrole-sep">•</span>
-                    <span>BUILDER</span>
-                </div>
-
-                <div class="hero-manifesto" id="heroManifesto">
-                    I BUILD. <span class="hero-manifesto-highlight">I EXPERIMENT.</span> I LEARN.
-                </div>
-
-                <div class="hero-grid">
-                    <div class="hero-intro">
-                        <p id="heroBioMain">
-                            Engineering student interested in AI, data, software systems and practical problem solving. I learn by building projects, experimenting with technology and turning ideas into working systems.
-                        </p>
-                        <p class="sub-lead" id="heroBioSub">
-                            Currently exploring Python applications, automation tools, neural networks, embedded hardware, and autonomous mobility at Kumaraguru College of Technology.
-                        </p>
-
-                        <div class="hero-actions" id="heroButtons">
-                            <a href="#projects" class="btn btn-primary" id="heroBtnProjects">
-                                View Projects ↓
-                            </a>
-                            <a href="https://github.com/gvaa404" target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="heroBtnGithub">
-                                GitHub ↗
-                            </a>
-                            <a href="https://www.linkedin.com/in/jeevanantham-k-489a9932a/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="heroBtnLinkedIn">
-                                LinkedIn ↗
-                            </a>
+                <div class="featured-grid" id="projectsList">
+                    <article class="featured-card" id="projGvaDownloader">
+                        <div class="project-art">
+                            <img src="/images/gva-downloader.svg" width="104" height="104" alt="">
                         </div>
-                    </div>
-
-                    <div class="hero-meta-panel" id="heroMetaPanel">
-                        <div class="meta-panel-title">
-                            <span>Academic Profile</span>
-                            <span>2024 — 2028</span>
+                        <div class="project-info">
+                            <h3><a href="/projects/gva-downloader/">GVA Downloader <svg class="icon" aria-hidden="true"><use href="/images/icons.svg#external"/></svg></a></h3>
+                            <p>A terminal app for downloading audio, video, and playlists with a choice of formats and quality.</p>
+                            <div class="project-tools">
+                                <span>Python</span><span>yt-dlp</span><span>Rich</span>
+                                <a href="https://github.com/gvaa404/GVA_DOWNLOADER" aria-label="GVA Downloader on GitHub" class="icon-button" target="_blank" rel="noopener noreferrer">
+                                    <svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg>
+                                </a>
+                            </div>
                         </div>
-                        <div class="meta-row">
-                            <span class="meta-key">Degree / Program</span>
-                            <span class="meta-val">B.Tech, Artificial Intelligence &amp; Data Science</span>
+                    </article>
+                    <article class="featured-card" id="projRock">
+                        <div class="project-art">
+                            <img src="/images/rock.svg" width="104" height="104" alt="">
                         </div>
-                        <div class="meta-row">
-                            <span class="meta-key">Institution</span>
-                            <span class="meta-val">Kumaraguru College of Technology (KCT), Coimbatore</span>
+                        <div class="project-info">
+                            <h3><a href="/projects/rock/">ROCK <svg class="icon" aria-hidden="true"><use href="/images/icons.svg#external"/></svg></a></h3>
+                            <p>Use your phone as a wireless mouse, keyboard, and media remote for a Windows laptop.</p>
+                            <div class="project-tools">
+                                <span>Python</span><span>Flask</span><span>PyAutoGUI</span>
+                                <a href="https://github.com/gvaa404/ROCK" aria-label="ROCK on GitHub" class="icon-button" target="_blank" rel="noopener noreferrer">
+                                    <svg class="icon" aria-hidden="true"><use href="/images/icons.svg#github"/></svg>
+                                </a>
+                            </div>
                         </div>
-                        <div class="meta-row">
-                            <span class="meta-key">Primary Focus</span>
-                            <span class="meta-val">AI/ML, Automation, Embedded &amp; Software Systems</span>
-                        </div>
-                        <div class="meta-row">
-                            <span class="meta-key">Handles</span>
-                            <span class="meta-val">GVA · Jeeva · @gvaa404</span>
-                        </div>
-                    </div>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <!-- ================= 01 / ABOUT ================= -->
+        <!-- ================= 02 / ABOUT ================= -->
         <section class="section-block" id="about">
             <div class="container">
                 <div class="section-grid">
                     <aside class="section-aside">
-                        <span class="section-num-tag">01 / ABOUT</span>
-                        <h2 class="section-main-title">Who I am</h2>
-                        <p class="section-summary-text">Background, approach to engineering, and what drives my work.</p>
+                        <span class="section-num-tag">02 / ABOUT</span>
+                        <h2 class="section-main-title">About me</h2>
+                        <p class="section-summary-text">I build. I experiment. I learn.</p>
                     </aside>
 
                     <div class="section-body">
                         <div class="about-content-block">
-                            <h3 class="block-subtitle">Background &amp; Curiosity</h3>
+                            <h3 class="block-subtitle">From Madurai to Coimbatore</h3>
                             <div class="prose-text" id="aboutBioProse">
                                 <p>
-                                    I'm an AI &amp; Data Science student at Kumaraguru College of Technology. Rather than treating computer science as abstract theory, I prefer to understand things by writing code, building systems, and seeing how components interact under real conditions.
+                                    I’m Jeevanantham, also known as Jeeva or GVA. I grew up in Madurai, where I worked part-time at my father’s photo studio. I edited photos, prepared prints, and talked to customers about what they wanted to see in the finished picture.
                                 </p>
                                 <p>
-                                    My background includes working part-time at my father's photo studio in Madurai throughout school and college. Handling digital photo editing, media processing, customer communication and studio operations gave me a strong appreciation for practical usability, attention to detail, and disciplined work habits alongside technical engineering.
+                                    Now I study AI and Data Science in Coimbatore. I still like to see the result of my work firsthand, whether that’s a phone controlling my laptop over Wi-Fi or a neural network classifying an image.
                                 </p>
                             </div>
                         </div>
 
-                        <div class="about-content-block" style="margin-top: 32px;">
+                        <div class="about-content-block">
                             <h3 class="block-subtitle">What I like to build</h3>
-                            <p class="prose-text" style="color: var(--text-muted); margin-bottom: 12px;">
-                                I am drawn to tools and systems that automate repetitive work, solve real problems, or connect software with hardware:
+                            <p class="prose-text">
+                                I like projects that save time or connect software with hardware.
                             </p>
 
                             <div class="build-domains-grid" id="buildDomains">
@@ -195,14 +234,14 @@
             </div>
         </section>
 
-        <!-- ================= 02 / EDUCATION ================= -->
+        <!-- ================= 03 / EDUCATION ================= -->
         <section class="section-block" id="education">
             <div class="container">
                 <div class="section-grid">
                     <aside class="section-aside">
-                        <span class="section-num-tag">02 / EDUCATION</span>
+                        <span class="section-num-tag">03 / EDUCATION</span>
                         <h2 class="section-main-title">Education</h2>
-                        <p class="section-summary-text">Formal degree program and foundational schooling.</p>
+                        <p class="section-summary-text">My schools in Madurai and engineering degree in Coimbatore.</p>
                     </aside>
 
                     <div class="section-body">
@@ -215,7 +254,7 @@
                                 </div>
                                 <div class="timeline-entry-org">Kumaraguru College of Technology (KCT), Coimbatore</div>
                                 <p class="timeline-entry-desc">
-                                    Undergraduate engineering curriculum focused on <strong>artificial intelligence</strong>, <strong>machine learning</strong>, <strong>deep learning</strong>, <strong>data science</strong>, <strong>autonomous mobility</strong>, <strong>embedded systems</strong>, <strong>data structures &amp; algorithms</strong>, and <strong>software development</strong>.
+                                    My coursework covers machine learning, data structures, and software development. In the lab, I work on search algorithms, neural networks, and autonomous mobility.
                                 </p>
                                 <div class="timeline-entry-tags">
                                     <span class="tag-mini">AI / ML</span>
@@ -229,7 +268,7 @@
 
                             <!-- Schooling -->
                             <div class="timeline-subnote" id="eduSchooling">
-                                <strong>School Foundations:</strong> Higher Secondary Education (Classes 6–12) at <em>R.M.P.S. Ramaiah Nadar Higher Secondary School</em>, Madurai · Primary &amp; Middle School (LKG–Class 5) at <em>Bharathiyar Matriculation School</em>, Madurai.
+                                I attended <em>Bharathiyar Matriculation School</em> from LKG through Class 5 and <em>R.M.P.S. Ramaiah Nadar Higher Secondary School</em> for Classes 6–12 in Madurai.
                             </div>
                         </div>
                     </div>
@@ -237,14 +276,14 @@
             </div>
         </section>
 
-        <!-- ================= 03 / EXPERIENCE ================= -->
+        <!-- ================= 04 / EXPERIENCE ================= -->
         <section class="section-block" id="experience">
             <div class="container">
                 <div class="section-grid">
                     <aside class="section-aside">
-                        <span class="section-num-tag">03 / EXPERIENCE</span>
+                        <span class="section-num-tag">04 / EXPERIENCE</span>
                         <h2 class="section-main-title">Experience</h2>
-                        <p class="section-summary-text">Internships, domain labs, and practical operational work.</p>
+                        <p class="section-summary-text">From photo editing to autonomous vehicles.</p>
                     </aside>
 
                     <div class="section-body">
@@ -257,7 +296,7 @@
                                 </div>
                                 <div class="timeline-entry-org">Kumaraguru College of Technology (KCT)</div>
                                 <p class="timeline-entry-desc">
-                                    Explored autonomous vehicles, sensor pipelines, robotics, and automation in intelligent transportation. Researched and formulated the concept for an <strong>Autonomous Harvest Vehicle</strong> to automate agricultural harvesting operations using sensor arrays.
+                                    I studied how autonomous vehicles use sensor data. I developed the <strong>Autonomous Harvest Vehicle</strong> concept to explore how a vehicle could detect obstacles while harvesting crops.
                                 </p>
                                 <div class="timeline-entry-tags">
                                     <span class="tag-mini">Autonomous Vehicles</span>
@@ -275,7 +314,7 @@
                                 </div>
                                 <div class="timeline-entry-org">EduSkills</div>
                                 <p class="timeline-entry-desc">
-                                    Built structured understanding of modern web architectures — client-side presentation, backend API handling, relational database interactions, and full-stack software development workflows.
+                                    I studied how a web interface sends requests to a backend API and how that API reads and writes data in a relational database.
                                 </p>
                                 <div class="timeline-entry-tags">
                                     <span class="tag-mini">Web Development</span>
@@ -293,7 +332,7 @@
                                 </div>
                                 <div class="timeline-entry-org">Family Photo Studio, Madurai</div>
                                 <p class="timeline-entry-desc">
-                                    Assisted with day-to-day operations: digital photo retouching, Photoshop composition, print processing, client requirements, and media asset management alongside school and college commitments.
+                                    Alongside school and college, I retouched photos in Photoshop, prepared files for printing, organized digital images, and worked with customers.
                                 </p>
                                 <div class="timeline-entry-tags">
                                     <span class="tag-mini">Photoshop</span>
@@ -307,14 +346,14 @@
             </div>
         </section>
 
-        <!-- ================= 04 / TECH STACK ================= -->
+        <!-- ================= 05 / TECH STACK ================= -->
         <section class="section-block" id="stack">
             <div class="container">
                 <div class="section-grid">
                     <aside class="section-aside">
-                        <span class="section-num-tag">04 / TECH STACK</span>
+                        <span class="section-num-tag">05 / TECH STACK</span>
                         <h2 class="section-main-title">Technical Profile</h2>
-                        <p class="section-summary-text">Languages, frameworks, databases, hardware tools, and software utilized in my builds.</p>
+                        <p class="section-summary-text">The languages, tools, and hardware I work with.</p>
                     </aside>
 
                     <div class="section-body">
@@ -424,142 +463,6 @@
             </div>
         </section>
 
-        <!-- ================= 05 / PROJECTS (CENTER OF PORTFOLIO) ================= -->
-        <section class="section-block" id="projects">
-            <div class="container">
-                <div class="section-grid">
-                    <aside class="section-aside">
-                        <span class="section-num-tag">05 / PROJECTS</span>
-                        <h2 class="section-main-title">Things I Build</h2>
-                        <p class="section-summary-text">Software tools, local systems, and engineering concepts created to solve real problems and learn deeply.</p>
-                        
-                        <div style="margin-top: 24px;">
-                            <a href="/projects/" class="btn btn-outline" style="width: 100%; justify-content: center; font-size: 12px;">
-                                Full Project Archive →
-                            </a>
-                        </div>
-                    </aside>
-
-                    <div class="section-body">
-                        <div class="projects-feed" id="projectsList">
-
-                            <!-- 01: GVA DOWNLOADER -->
-                            <article class="project-technical-row" id="projGvaDownloader">
-                                <div class="project-header-meta">
-                                    <span class="project-num-badge">01 // SOFTWARE PROJECT</span>
-                                    <span class="project-status-tag completed">● COMPLETED</span>
-                                </div>
-                                <h3 class="project-title">
-                                    <a href="/projects/gva-downloader/">GVA Downloader</a>
-                                </h3>
-                                <div class="project-tech-line">
-                                    PYTHON · FLASK · YT-DLP · WEB UI · GIT
-                                </div>
-                                <p class="project-desc-text">
-                                    A Python and Flask media downloader application with a clean browser interface. Features custom video/audio stream resolution, format selection, organized directory saving, and robust error handling across multiple release versions (V1 → V2).
-                                </p>
-                                <div class="project-action-links">
-                                    <a href="/projects/gva-downloader/" class="project-action-btn primary">
-                                        Case Study →
-                                    </a>
-                                    <a href="https://github.com/gvaa404/GVA_DOWNLOADER" target="_blank" rel="noopener noreferrer" class="project-action-btn">
-                                        GitHub Repo ↗
-                                    </a>
-                                </div>
-                            </article>
-
-                            <!-- 02: ROCK -->
-                            <article class="project-technical-row" id="projRock">
-                                <div class="project-header-meta">
-                                    <span class="project-num-badge">02 // SYSTEM &amp; AUTOMATION</span>
-                                    <span class="project-status-tag completed">● COMPLETED</span>
-                                </div>
-                                <h3 class="project-title">
-                                    <a href="/projects/rock/">ROCK</a>
-                                </h3>
-                                <div class="project-tech-line">
-                                    PYTHON · FLASK · PYAUTOGUI · REST API · WINDOWS AUTOMATION
-                                </div>
-                                <p class="project-desc-text">
-                                    A local Flask-based remote control dashboard for controlling a Windows laptop from another device (such as a phone) on the same Wi-Fi network. Includes mouse/keyboard simulation, media controls, Brave browser navigation, clipboard sharing, and diagnostic monitoring with CSRF tokens and sandboxed file sharing.
-                                </p>
-                                <div class="project-action-links">
-                                    <a href="/projects/rock/" class="project-action-btn primary">
-                                        Case Study →
-                                    </a>
-                                    <a href="https://github.com/gvaa404/ROCK" target="_blank" rel="noopener noreferrer" class="project-action-btn">
-                                        GitHub Repo ↗
-                                    </a>
-                                </div>
-                            </article>
-
-                            <!-- 03: AUTONOMOUS HARVEST VEHICLE -->
-                            <article class="project-technical-row" id="projHarvest">
-                                <div class="project-header-meta">
-                                    <span class="project-num-badge">03 // MOBILITY &amp; ROBOTICS</span>
-                                    <span class="project-status-tag concept">● CONCEPT</span>
-                                </div>
-                                <h3 class="project-title">
-                                    Autonomous Harvest Vehicle
-                                </h3>
-                                <div class="project-tech-line">
-                                    ROBOTICS · SENSORS · AUTOMATION · EMBEDDED SYSTEMS
-                                </div>
-                                <p class="project-desc-text">
-                                    An autonomous agricultural vehicle concept exploring robotics and sensor arrays to assist in field harvesting operations. Formulated during the Autonomous Mobility domain internship at Kumaraguru College of Technology.
-                                </p>
-                                <div class="project-action-links">
-                                    <span class="tag-mini">Domain Research Concept</span>
-                                    <span class="tag-mini">KCT Mobility Lab</span>
-                                </div>
-                            </article>
-
-                            <!-- 04: HOME APPLIANCE SERVICES -->
-                            <article class="project-technical-row" id="projAppliance">
-                                <div class="project-header-meta">
-                                    <span class="project-num-badge">04 // WEB PLATFORM</span>
-                                    <span class="project-status-tag concept">● CONCEPT</span>
-                                </div>
-                                <h3 class="project-title">
-                                    Home Appliance Services Platform
-                                </h3>
-                                <div class="project-tech-line">
-                                    HTML5 · CSS3 · JAVASCRIPT · RESPONSIVE WEB
-                                </div>
-                                <p class="project-desc-text">
-                                    A structured web platform concept designed to connect households with local appliance repair and maintenance professionals, featuring categorized directory listings, search, and service request flows.
-                                </p>
-                                <div class="project-action-links">
-                                    <span class="tag-mini">Web Design Concept</span>
-                                </div>
-                            </article>
-
-                            <!-- 05: AI / ML EXPERIMENTS -->
-                            <article class="project-technical-row" id="projAILab">
-                                <div class="project-header-meta">
-                                    <span class="project-num-badge">05 // AI LAB EXPERIMENTS</span>
-                                    <span class="project-status-tag experimental">● LAB WORK</span>
-                                </div>
-                                <h3 class="project-title">
-                                    AI &amp; ML Academic Experiments
-                                </h3>
-                                <div class="project-tech-line">
-                                    PYTHON · NEURAL NETWORKS · CNN · HEURISTIC SEARCH · BAYES
-                                </div>
-                                <p class="project-desc-text">
-                                    Hands-on laboratory implementations covering BFS &amp; DFS graph search, Minimax algorithms, N-Queens backtracking, Bayesian networks, Hidden Markov Models, Artificial Neural Networks (ANNs), and Convolutional Neural Networks (CNNs).
-                                </p>
-                                <div class="project-action-links">
-                                    <span class="tag-mini">Academic &amp; Personal Lab</span>
-                                </div>
-                            </article>
-
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
         <!-- ================= 06 / CURRENTLY LEARNING ================= -->
         <section class="section-block" id="learning">
             <div class="container">
@@ -567,7 +470,7 @@
                     <aside class="section-aside">
                         <span class="section-num-tag">06 / LEARNING</span>
                         <h2 class="section-main-title">Currently Learning</h2>
-                        <p class="section-summary-text">A transparent, living profile of topics and technologies I am actively practicing and exploring.</p>
+                        <p class="section-summary-text">What I’m studying and putting into practice.</p>
                     </aside>
 
                     <div class="section-body">
@@ -636,7 +539,7 @@
                                 <div class="journey-marker"></div>
                                 <div class="journey-label">Hands-on Builds</div>
                                 <div class="journey-title">First Software &amp; Automation Systems</div>
-                                <p class="journey-desc">Built <em>GVA Downloader</em> (Python/Flask media utility) and <em>ROCK</em> (local network Windows remote controller) to apply theory to real tools.</p>
+                                <p class="journey-desc">Built <em>GVA Downloader</em> to manage media downloads and <em>ROCK</em> to control a Windows laptop over Wi-Fi.</p>
                             </div>
 
                             <div class="journey-node">
@@ -665,7 +568,7 @@
                     <aside class="section-aside">
                         <span class="section-num-tag">08 / OPEN SOURCE</span>
                         <h2 class="section-main-title">Open Source</h2>
-                        <p class="section-summary-text">Active learning in public software collaboration.</p>
+                        <p class="section-summary-text">How I’m learning to collaborate on GitHub.</p>
                     </aside>
 
                     <div class="section-body">
@@ -673,7 +576,7 @@
                             <div>
                                 <h3 class="oss-info-title">Learning to Contribute</h3>
                                 <p class="oss-info-desc">
-                                    I publish my personal tools and experiments on GitHub and am actively learning how to contribute to real-world developer tools and open-source projects.
+                                    I share my tools on GitHub. I’m reading other projects’ code and looking for small fixes and documentation improvements I can contribute.
                                 </p>
                             </div>
                             <a href="https://github.com/gvaa404" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="btnOssGithub">
@@ -728,13 +631,11 @@
                     <span>Jeevanantham K · B.Tech AI &amp; Data Science @ KCT</span>
                 </div>
                 <div>
-                    <span>ENGINEERING NOTEBOOK &amp; PORTFOLIO • 2026</span>
+                    <span><a class="text-link" href="#hero">Back to top <svg class="icon up" aria-hidden="true"><use href="/images/icons.svg#down"/></svg></a></span>
                 </div>
             </div>
         </div>
     </footer>
-
-    <script src="/js/theme.js"></script>
 </body>
 
 </html>

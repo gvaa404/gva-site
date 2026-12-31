@@ -6,7 +6,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const app = express();
-const PORT = 3000;
+const PORT = Number(process.env.PORT || 3000);
 const HOST = '0.0.0.0';
 
 const publicPath = path.join(__dirname, 'public');
@@ -17,9 +17,9 @@ app.use(express.static(publicPath, {
   index: 'index.html'
 }));
 
-// Route fallback
+// Unknown URLs should not display a copy of the homepage.
 app.use((req, res) => {
-  res.status(404).sendFile(path.join(publicPath, 'index.html'));
+  res.status(404).sendFile(path.join(publicPath, '404.html'));
 });
 
 app.listen(PORT, HOST, () => {

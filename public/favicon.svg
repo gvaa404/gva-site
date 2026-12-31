@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="GVA">
+    <rect width="64" height="64" rx="12" fill="#121212"/>
+    <text x="32" y="42" font-family="'DejaVu Sans', 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="700" fill="#ECECED" text-anchor="middle">G</text>
+    <rect x="18" y="48" width="28" height="5" rx="2.5" fill="#2EA043"/>
+</svg>
