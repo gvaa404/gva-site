@@ -1767,6 +1767,33 @@ a {
 }
 
 /* Project demonstrations */
+.watch-recording {
+    position: relative;
+    color: var(--accent);
+    white-space: nowrap;
+    text-decoration: underline;
+    text-underline-offset: .2em;
+}
+.demo-chapters:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 16px 0 22px;
+}
+.demo-chapters button {
+    padding: 9px 12px;
+    min-height: 44px;
+    cursor: pointer;
+    font: 500 13px/1.5 var(--font-mono);
+    color: var(--accent);
+    background: var(--bg-surface-subtle);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+}
+.demo-chapters button:hover {
+    border-color: var(--accent);
+    background: var(--bg-surface);
+}
 .demo-section .section-body { min-width: 0; }
 .demo-section video, .demo-section img {
     display: block;

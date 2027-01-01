@@ -53,6 +53,8 @@ I prefer learning through experimentation and turning ideas into working systems
 
 A portable Python terminal app for audio, video, and playlist downloads.
 
+[Watch the Windows demo (1:03)](https://gva.dpdns.org/projects/gva-downloader/#demo) · [Original recording](public/linkedin-video.mp4)
+
 **Technologies:**
 
 `Python` `yt-dlp` `Rich` `FFmpeg`
