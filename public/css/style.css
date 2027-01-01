@@ -1765,3 +1765,59 @@ a {
     .lab-link small { font-size: 13px; }
     .bars i { width: 6px; }
 }
+
+/* Project demonstrations */
+.demo-section .section-body { min-width: 0; }
+.demo-section video, .demo-section img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: #0b1016;
+}
+.demo-section figcaption, .demo-section .demo-links {
+    margin-top: 14px;
+    color: var(--text-muted);
+    font-size: .94rem;
+    line-height: 1.65;
+}
+.demo-section a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: .2em;
+}
+.demo-phones {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 640px;
+}
+.demo-phones img, .demo-phones video {
+    aspect-ratio: 400 / 860;
+    object-fit: cover;
+    object-position: top;
+}
+.demo-section .demo-flow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin: 24px 0;
+    list-style: none;
+    font: 500 .86rem/1.6 var(--font-mono);
+    color: var(--accent);
+}
+.demo-flow li { display: flex; align-items: center; gap: 10px; }
+.demo-flow li:not(:last-child)::after { content: "→"; color: var(--text-muted); }
+.demo-flow span {
+    padding: 8px 12px;
+    border: 1px solid var(--border);
+    background: var(--bg-surface-subtle);
+    border-radius: 8px;
+}
+@media (max-width: 600px) {
+    .demo-phones { grid-template-columns: 1fr; max-width: 340px; margin: auto; }
+    .demo-section .demo-flow { align-items: flex-start; flex-direction: column; }
+    .demo-flow li:not(:last-child)::after { content: "↓"; }
+}

@@ -116,9 +116,30 @@
                     <a href="https://github.com/gvaa404/GVA_DOWNLOADER" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="btnSource">
                         View Source on GitHub ↗
                     </a>
-                    <a href="/projects/" class="btn btn-outline">
-                        ← Back to Archive
+                    <a href="#demo" class="btn btn-outline">
+                        Watch demo ↓
                     </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block demo-section" aria-labelledby="demo-heading" id="demo">
+            <div class="container">
+                <div class="section-grid">
+                    <aside class="section-aside">
+                        <span class="section-num-tag">DEMO / V2.1 PREVIEW</span>
+                        <h2 class="section-main-title" id="demo-heading">Three tracks from a playlist</h2>
+                        <p class="section-summary-text">I selected items 5 to 7 to check that the counter starts at 1 and the filenames keep their original numbers.</p>
+                    </aside>
+                    <div class="section-body">
+                        <figure>
+                            <video width="1246" height="852" controls playsinline muted preload="none" poster="downloader.png" aria-label="Silent walkthrough of three selected playlist items" src="playlist.mp4"></video>
+                            <figcaption>9 seconds · Output from a local test clip. The counter reaches 3/3 and the summary shows three audio files. <a href="downloader.png">Open terminal screenshot</a></figcaption>
+                        </figure>
+                        <ol class="demo-flow" aria-label="How it works"><li><span>Selected links</span></li><li><span>yt-dlp</span></li><li><span>FFmpeg</span></li><li><span>File history</span></li></ol>
+                        <p class="prose-text">After conversion, the app checks that each MP3 exists before it records the path. For a batch of links, Ctrl+C pauses the queue. Option 5 lets me retry the unfinished links.</p>
+                        <p class="demo-links"><a href="https://github.com/gvaa404/GVA_DOWNLOADER/tree/review/downloader-2-1#readme">Preview code and setup instructions ↗</a></p>
+                    </div>
                 </div>
             </div>
         </section>

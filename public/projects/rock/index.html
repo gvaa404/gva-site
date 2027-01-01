@@ -6,11 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>ROCK — Project Note | Jeevanantham K (GVA)</title>
-    <meta name="description" content="ROCK — A local Flask-based Windows remote control dashboard built by Jeevanantham K (GVA).">
+    <meta name="description" content="ROCK — A Flask remote control dashboard for Windows and Linux X11 built by Jeevanantham K (GVA).">
 
     <!-- Open Graph / Meta -->
     <meta property="og:title" content="ROCK — Project Note | GVA">
-    <meta property="og:description" content="A local Flask-based Windows remote control dashboard.">
+    <meta property="og:description" content="A Flask remote control dashboard for Windows and Linux X11.">
     <meta property="og:type" content="article">
 
     <meta name="theme-color" content="#F9FAF7" media="(prefers-color-scheme: light)">
@@ -90,7 +90,7 @@
                 </h1>
 
                 <p class="page-desc">
-                    I built a browser dashboard that turns my phone into a remote for my Windows laptop. Flask receives commands over the local network and Python handles the desktop controls.
+                    I built a phone dashboard for my Windows laptop and added Linux X11 support for slides, file sharing and system monitoring. The app launcher, VLC and browser controls still require Windows.
                 </p>
 
                 <div class="spec-grid" id="projectSpecs">
@@ -100,7 +100,7 @@
                     </div>
                     <div class="spec-cell">
                         <span class="spec-cell-label">OS Target</span>
-                        <span class="spec-cell-value">Windows OS &amp; Mobile Web</span>
+                        <span class="spec-cell-value">Windows &amp; Linux X11 preview</span>
                     </div>
                     <div class="spec-cell">
                         <span class="spec-cell-label">Security</span>
@@ -116,9 +116,36 @@
                     <a href="https://github.com/gvaa404/ROCK" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="btnSource">
                         View Repository on GitHub ↗
                     </a>
-                    <a href="/projects/" class="btn btn-outline">
-                        ← Back to Archive
+                    <a href="#demo" class="btn btn-outline">
+                        Watch demo ↓
                     </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block demo-section" aria-labelledby="demo-heading" id="demo">
+            <div class="container">
+                <div class="section-grid">
+                    <aside class="section-aside">
+                        <span class="section-num-tag">DEMO / V2.0 PREVIEW</span>
+                        <h2 class="section-main-title" id="demo-heading">Present from a phone</h2>
+                        <p class="section-summary-text">I wanted to move through a slide deck without walking back to the keyboard. The phone can also show how hard the laptop is working.</p>
+                    </aside>
+                    <div class="section-body">
+                        <div class="demo-phones">
+                            <figure>
+                                <video width="600" height="1290" controls playsinline muted preload="none" poster="slides.png" aria-label="Silent walkthrough of the slide remote and laptop status" src="slides.mp4"></video>
+                                <figcaption>12 seconds · Start a slideshow, advance and exit, then check the performance graph. <a href="slides.png">Open remote screenshot</a></figcaption>
+                            </figure>
+                            <figure>
+                                <a href="status.png"><img src="status.png" width="800" height="2090" loading="lazy" alt="ROCK laptop status showing CPU and memory graphs with sample readings"></a>
+                                <figcaption>Both previews use simulated laptop readings and key presses. <a href="status.png">Open full dashboard</a></figcaption>
+                            </figure>
+                        </div>
+                        <ol class="demo-flow" aria-label="How it works"><li><span>Phone browser</span></li><li><span>Flask session</span></li><li><span>PyAutoGUI</span></li><li><span>Active slide deck</span></li></ol>
+                        <p class="prose-text">An optional two-finger pinch advances one slide. I adapted the <a href="/projects/ai-lab/#gesture-control">AI &amp; DS Lab gesture experiment</a> to require three consecutive touch samples. Releasing both fingers resets the control.</p>
+                        <p class="demo-links"><a href="https://github.com/gvaa404/ROCK/tree/review/rock-2#readme">Preview code and setup instructions ↗</a></p>
+                    </div>
                 </div>
             </div>
         </section>
@@ -214,7 +241,7 @@
                                 The dashboard can send keystrokes and open apps on my laptop. I built it for use on a trusted local network and added a password prompt for access.
                             </p>
                             <p>
-                                I limited file transfers to the RockShare folder and restricted the launcher to a list of approved applications.
+                                RockShare rejects duplicate filenames so I can keep both files by renaming the incoming copy. I can also review active sessions and sign out another device.
                             </p>
                         </div>
                     </div>
