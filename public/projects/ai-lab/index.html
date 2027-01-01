@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI &amp; Data Science Lab | Jeevanantham K (GVA)</title>
+    <meta name="description" content="Seven visual Python experiments with output charts and downloadable Jupyter notebooks by Jeevanantham K.">
+
+    <!-- Open Graph / Meta -->
+    <meta property="og:title" content="AI &amp; Data Science Lab | Jeevanantham K (GVA)">
+    <meta property="og:description" content="Seven visual Python experiments with output charts and downloadable Jupyter notebooks by Jeevanantham K.">
+    <meta property="og:type" content="website">
+
+    <meta name="theme-color" content="#F9FAF7" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+
+    <link rel="canonical" href="https://gva.dpdns.org/projects/ai-lab/">
+
+    <!-- Icons -->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+    <meta property="og:site_name" content="GVA — Jeevanantham K">
+    <meta property="og:url" content="https://gva.dpdns.org/projects/ai-lab/">
+    <meta property="og:image" content="https://gva.dpdns.org/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="GVA portfolio card — Jeevanantham K, AI and Data Science student and builder">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://gva.dpdns.org/og-image.png">
+
+    <script src="/js/theme.js"></script>
+    <script src="/js/navigation.js" defer></script>
+    <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="lab.css">
+    <script src="lab.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#mainContent">Skip to content</a>
+
+    <!-- ================= SITE HEADER ================= -->
+    <header class="site-header" id="header">
+        <div class="container">
+            <nav aria-label="Main">
+                <a href="/" class="logo" id="siteLogo" aria-label="GVA home">GVA<span class="logo-dot">_</span></a>
+
+                <button class="icon-button menu-toggle" id="menuToggle" type="button" hidden
+                        aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">
+                    <svg class="icon menu-open" aria-hidden="true"><use href="/images/icons.svg#menu"/></svg>
+                    <svg class="icon menu-close" aria-hidden="true"><use href="/images/icons.svg#close"/></svg>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="/" id="navHome">Home</a></li>
+                    <li><a href="/projects/" id="navProjects" aria-current="location">Projects</a></li>
+                    <li><a href="/#about" id="navAbout">About</a></li>
+                    <li><a href="/#education" id="navEducation">Education</a></li>
+                    <li><a href="/#experience" id="navExperience">Experience</a></li>
+                    <li><a href="/#stack" id="navStack">Stack</a></li>
+                    <li><a href="/#learning" id="navLearning">Learning</a></li>
+                    <li><a href="/#connect" id="navConnect">Connect</a></li>
+                </ul>
+                <button class="icon-button theme-toggle" id="themeToggle" type="button" hidden aria-label="Switch theme">
+                    <svg class="icon moon" aria-hidden="true"><use href="/images/icons.svg#moon"/></svg>
+                    <svg class="icon sun" aria-hidden="true"><use href="/images/icons.svg#sun"/></svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main id="mainContent" tabindex="-1">
+
+        <div class="container lab">
+            <a href="/projects/" class="back-crumb">← All projects</a>
+            <div class="lab-title">
+                <h1 class="page-title">AI &amp; Data Science Lab</h1>
+                <a class="text-link" download href="ai-ds-demos.zip">Download all demos (.zip) ↓</a>
+            </div>
+            <p class="lab-intro">One working app and six notebook experiments. Compare the results or download a notebook to run it yourself.</p>
+            <div class="lab-grid">
+                <nav class="lab-index" aria-label="Experiments">
+                    <a href="#color-palette"><span>01</span>Colour palette</a>
+                    <a href="#studio-sales"><span>02</span>Studio sales</a>
+                    <a href="#blur-detection"><span>03</span>Blur detection</a>
+                    <a href="#movie-recommendations"><span>04</span>Movie recommendations</a>
+                    <a href="#tamil-sentiment"><span>05</span>Tamil-English sentiment</a>
+                    <a href="#gesture-control"><span>06</span>Gesture controls</a>
+                    <a href="#studio-ai"><span>07</span>Studio forecast</a>
+                </nav>
+                <label class="lab-select" hidden>Choose an experiment
+                    <select>
+                        <option value="color-palette">01 · Colour palette</option>
+                        <option value="studio-sales">02 · Studio sales</option>
+                        <option value="blur-detection">03 · Blur detection</option>
+                        <option value="movie-recommendations">04 · Movie recommendations</option>
+                        <option value="tamil-sentiment">05 · Tamil-English sentiment</option>
+                        <option value="gesture-control">06 · Gesture controls</option>
+                        <option value="studio-ai">07 · Studio forecast</option>
+                    </select>
+                </label>
+                <div class="results">
+                <article class="experiment" id="color-palette" aria-labelledby="color-palette-title">
+                    <span class="section-num-tag">01 / K-means · Sample image</span>
+                    <h2 id="color-palette-title">Image colour palette extractor</h2>
+                    <p>Pick a photo and extract a palette of two to eight colours. The Flask app shows each colour’s HEX code, RGB values and share of the image. Click a swatch to copy its HEX code.</p>
+                    <p class="tech">Python · NumPy · Pillow · Flask</p>
+                    <div class="views" aria-label="Output images" role="group">
+                        <a href="color-palette-app.png" data-alt="The local app shows the source illustration and five sampled colours.">App preview</a>
+                        <a href="color-palette-01-result.png" data-alt="Pale green leads at 30.8%, followed by dark green at 23.7%.">Five colours</a>
+                        <a href="color-palette-02-comparison.png" data-alt="Two clusters combine multiple shades into light and dark groups.">Two colours</a>
+                    </div>
+                    <a class="result-image" href="color-palette-app.png" target="_blank" rel="noopener" title="Open full-size image">
+                        <img src="color-palette-app.png" width="1280" height="900" alt="The local app shows the source illustration and five sampled colours." loading="lazy">
+                    </a>
+                    <p class="finding"><strong>Key finding</strong>With five colours, pale green (#A6D6B5) covers 30.8% of the sample. Switch to two colours to see how the shades merge into broader groups.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" download href="color-palette.ipynb">Download notebook (.ipynb) ↓</a>
+                        <a class="btn btn-outline save-image" download href="color-palette-app.png">Save image ↓</a>
+                    </div>
+                    <h3>Inside the project</h3>
+                    <dl class="project-notes">
+                        <div>
+                            <dt>Input data</dt>
+                            <dd>The portfolio illustration supplies the sample. The app accepts JPG, PNG and WebP files up to 10 MB and 25 megapixels.</dd>
+                        </div>
+                        <div>
+                            <dt>Method</dt>
+                            <dd>Pillow reduces the image to at most 200 × 200 pixels. K-means assigns each visible pixel to its nearest RGB centre, then averages each group. The process stops when the centres settle or after 20 rounds.</dd>
+                        </div>
+                        <div>
+                            <dt>Limitations</dt>
+                            <dd>Sampling can miss small details. Two shades that are close in RGB space may still look quite different to a person.</dd>
+                        </div>
+                        <div>
+                            <dt>Next test</dt>
+                            <dd>Run the notebook with eight colours and check which shades separate the sky from the hills.</dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="experiment" id="studio-sales" aria-labelledby="studio-sales-title">
+                    <span class="section-num-tag">02 / Python · Fictional orders</span>
+                    <h2 id="studio-sales-title">Photo studio sales</h2>
+                    <p>Which services keep a photo studio busy, and which bring in the most money? Compare the same orders by volume and revenue to see how the ranking changes.</p>
+                    <p class="tech">Python · Grouped totals · Matplotlib</p>
+                    <div class="views" aria-label="Output images" role="group">
+                        <a href="studio-sales-01-result.png" data-alt="Eight passport orders, six print orders, three retouching orders and three portrait sessions.">Order volume</a>
+                        <a href="studio-sales-02-comparison.png" data-alt="Portraits earned 1,500 rupees, passport photos 800, prints and retouching 600 each.">Revenue</a>
+                    </div>
+                    <a class="result-image" href="studio-sales-01-result.png" target="_blank" rel="noopener" title="Open full-size image">
+                        <img src="studio-sales-01-result.png" width="1280" height="704" alt="Eight passport orders, six print orders, three retouching orders and three portrait sessions." loading="lazy">
+                    </a>
+                    <p class="finding"><strong>Key finding</strong>Passport photos lead with eight orders worth ₹800. Just three portrait sessions earn ₹1,500. Across all four services, sales total ₹3,500, or ₹175 per order.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" download href="studio-sales.ipynb">Download notebook (.ipynb) ↓</a>
+                        <a class="btn btn-outline save-image" download href="studio-sales-01-result.png">Save image ↓</a>
+                    </div>
+                    <h3>Inside the project</h3>
+                    <dl class="project-notes">
+                        <div>
+                            <dt>Input data</dt>
+                            <dd>Twenty fictional orders across passport photos, prints, retouching and portrait sessions. Each price covers one complete order in rupees.</dd>
+                        </div>
+                        <div>
+                            <dt>Method</dt>
+                            <dd>Count the orders in each service, then add their prices. Divide total revenue by the number of orders to find the average order value.</dd>
+                        </div>
+                        <div>
+                            <dt>Limitations</dt>
+                            <dd>The sample excludes material costs and staff time, so it cannot tell us which service earns the most profit.</dd>
+                        </div>
+                        <div>
+                            <dt>Next test</dt>
+                            <dd>Add a cost and a time estimate to each order, then compare profit per hour across services.</dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="experiment" id="blur-detection" aria-labelledby="blur-detection-title">
+                    <span class="section-num-tag">03 / Computer vision · Synthetic edges</span>
+                    <h2 id="blur-detection-title">Blurry photo detector</h2>
+                    <p>Could a studio flag soft photos before printing? This experiment tests a sharpness rule on a single line of brightness values and shows where it fails.</p>
+                    <p class="tech">Python · NumPy · Image processing</p>
+                    <div class="views" aria-label="Output images" role="group">
+                        <a href="blur-detection-01-result.png" data-alt="Peak brightness changes of 1, 0.5 and 0.2 for sharp, soft and gradual edges.">Edge strength</a>
+                        <a href="blur-detection-02-comparison.png" data-alt="The gradual edge and the blank wall both score below 0.3.">Failure case</a>
+                    </div>
+                    <a class="result-image" href="blur-detection-01-result.png" target="_blank" rel="noopener" title="Open full-size image">
+                        <img src="blur-detection-01-result.png" width="1280" height="704" alt="Peak brightness changes of 1, 0.5 and 0.2 for sharp, soft and gradual edges." loading="lazy">
+                    </a>
+                    <p class="finding"><strong>Key finding</strong>The sharp edge scores 1.0 and the gradual edge scores 0.2. The blank wall scores zero, so the rule also flags a surface that could be perfectly in focus.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" download href="blur-detection.ipynb">Download notebook (.ipynb) ↓</a>
+                        <a class="btn btn-outline save-image" download href="blur-detection-01-result.png">Save image ↓</a>
+                    </div>
+                    <h3>Inside the project</h3>
+                    <dl class="project-notes">
+                        <div>
+                            <dt>Input data</dt>
+                            <dd>Four simulated strips of eight brightness values each. Three represent edges with different levels of softness. The fourth represents a blank wall.</dd>
+                        </div>
+                        <div>
+                            <dt>Method</dt>
+                            <dd>Measure the absolute change between each pair of neighbouring values. Use the largest change as the focus score and flag scores below 0.3 for review.</dd>
+                        </div>
+                        <div>
+                            <dt>Limitations</dt>
+                            <dd>Low contrast and blur can produce similar scores. This experiment has only tested synthetic signals.</dd>
+                        </div>
+                        <div>
+                            <dt>Next test</dt>
+                            <dd>Photograph the same scene in and out of focus. Compare scores across several parts of each photo.</dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="experiment" id="movie-recommendations" aria-labelledby="movie-recommendations-title">
+                    <span class="section-num-tag">04 / Cosine similarity · Fictional films</span>
+                    <h2 id="movie-recommendations-title">Movie recommendations</h2>
+                    <p>How can a film catalogue suggest a movie before it has any ratings? This notebook ranks films by how closely their genres match a viewer’s preferences.</p>
+                    <p class="tech">Python · NumPy · Cosine similarity</p>
+                    <div class="views" aria-label="Output images" role="group">
+                        <a href="movie-recommendations-01-result.png" data-alt="Night Trail is the closest adventure and mystery match, scoring 1.">Adventure and mystery</a>
+                        <a href="movie-recommendations-02-comparison.png" data-alt="Sunday Bus scores 1 for comedy, ahead of Lost Ticket at 0.71.">Comedy</a>
+                    </div>
+                    <a class="result-image" href="movie-recommendations-01-result.png" target="_blank" rel="noopener" title="Open full-size image">
+                        <img src="movie-recommendations-01-result.png" width="1280" height="704" alt="Night Trail is the closest adventure and mystery match, scoring 1." loading="lazy">
+                    </a>
+                    <p class="finding"><strong>Key finding</strong>Night Trail ranks first for adventure and mystery. For comedy alone, Sunday Bus scores 1.00 and Lost Ticket scores 0.71 because it also carries an adventure tag.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" download href="movie-recommendations.ipynb">Download notebook (.ipynb) ↓</a>
+                        <a class="btn btn-outline save-image" download href="movie-recommendations-01-result.png">Save image ↓</a>
+                    </div>
+                    <h3>Inside the project</h3>
+                    <dl class="project-notes">
+                        <div>
+                            <dt>Input data</dt>
+                            <dd>Four fictional films and three genre tags. Each film gets a 1 or 0 for adventure, comedy and mystery. The two example viewers choose different combinations.</dd>
+                        </div>
+                        <div>
+                            <dt>Method</dt>
+                            <dd>Encode the viewer’s preferences using the same three tags. Calculate cosine similarity between the viewer and each film, then sort from highest to lowest. A score of 1 is a perfect match here.</dd>
+                        </div>
+                        <div>
+                            <dt>Limitations</dt>
+                            <dd>The scores measure genre overlap. No viewer feedback is available to tell whether the suggestions were enjoyable.</dd>
+                        </div>
+                        <div>
+                            <dt>Next test</dt>
+                            <dd>Let viewers weight each genre and check how often their favourite film appears in the top three.</dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="experiment" id="tamil-sentiment" aria-labelledby="tamil-sentiment-title">
+                    <span class="section-num-tag">05 / NLP · Six sample reviews</span>
+                    <h2 id="tamil-sentiment-title">Tamil-English sentiment</h2>
+                    <p>“Nalla” means good, but “nalla illa” means not good. This notebook explores how word order changes the meaning of short reviews that mix English and Tamil written in Latin letters.</p>
+                    <p class="tech">Python · Text processing · Rule-based NLP</p>
+                    <div class="views" aria-label="Output images" role="group">
+                        <a href="tamil-sentiment-01-result.png" data-alt="A word list gets four of six examples right.">Word list</a>
+                        <a href="tamil-sentiment-02-comparison.png" data-alt="A negation rule matches all six examples in this small test set.">Negation rule</a>
+                    </div>
+                    <a class="result-image" href="tamil-sentiment-01-result.png" target="_blank" rel="noopener" title="Open full-size image">
+                        <img src="tamil-sentiment-01-result.png" width="1280" height="704" alt="A word list gets four of six examples right." loading="lazy">
+                    </a>
+                    <p class="finding"><strong>Key finding</strong>The word list labels four of six reviews correctly. The negation rule fixes “not good” and “nalla illa”, bringing the count to six of six on these examples.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" download href="tamil-sentiment.ipynb">Download notebook (.ipynb) ↓</a>
+                        <a class="btn btn-outline save-image" download href="tamil-sentiment-01-result.png">Save image ↓</a>
+                    </div>
+                    <h3>Inside the project</h3>
+                    <dl class="project-notes">
+                        <div>
+                            <dt>Input data</dt>
+                            <dd>Six invented reviews with positive or negative labels. Examples include “nalla movie”, “very bad”, “not good” and “nalla illa”.</dd>
+                        </div>
+                        <div>
+                            <dt>Method</dt>
+                            <dd>Give positive words a score of +1 and negative words −1. Sum the scores for each review. In the second version, reverse the score of a word immediately after “not” or before “illa”.</dd>
+                        </div>
+                        <div>
+                            <dt>Limitations</dt>
+                            <dd>The same six sentences informed the rule and the evaluation. The result gives no estimate of accuracy on unseen reviews.</dd>
+                        </div>
+                        <div>
+                            <dt>Next test</dt>
+                            <dd>Collect a separate set of reviews with spelling variations, mixed opinions and sarcasm, then inspect the errors.</dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="experiment" id="gesture-control" aria-labelledby="gesture-control-title">
+                    <span class="section-num-tag">06 / Gesture logic · Simulated inputs</span>
+                    <h2 id="gesture-control-title">Hand gesture controller</h2>
+                    <p>A single noisy hand-tracking frame can trigger an unwanted click. This simulation compares an immediate response with a rule that waits for a stable pinch.</p>
+                    <p class="tech">Python · Event detection · Matplotlib</p>
+                    <div class="views" aria-label="Output images" role="group">
+                        <a href="gesture-control-01-result.png" data-alt="The immediate trigger counts two false events and one held pinch.">Immediate trigger</a>
+                        <a href="gesture-control-02-comparison.png" data-alt="After waiting three frames, only the held pinch produces an event.">Three-frame trigger</a>
+                    </div>
+                    <a class="result-image" href="gesture-control-01-result.png" target="_blank" rel="noopener" title="Open full-size image">
+                        <img src="gesture-control-01-result.png" width="1280" height="704" alt="The immediate trigger counts two false events and one held pinch." loading="lazy">
+                    </a>
+                    <p class="finding"><strong>Key finding</strong>Waiting three frames cuts the false events from two to zero and still registers the held pinch once. The intended event arrives two frames later.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" download href="gesture-control.ipynb">Download notebook (.ipynb) ↓</a>
+                        <a class="btn btn-outline save-image" download href="gesture-control-01-result.png">Save image ↓</a>
+                    </div>
+                    <h3>Inside the project</h3>
+                    <dl class="project-notes">
+                        <div>
+                            <dt>Input data</dt>
+                            <dd>Two simulated eight-frame signals. One contains two isolated detections and the other contains a pinch held for four frames. The notebook uses no camera and sends no clicks.</dd>
+                        </div>
+                        <div>
+                            <dt>Method</dt>
+                            <dd>Count consecutive frames with a detected pinch. Trigger one event when the count reaches the threshold, then wait for release before allowing another event.</dd>
+                        </div>
+                        <div>
+                            <dt>Limitations</dt>
+                            <dd>A quick intentional pinch lasting fewer than three frames would also disappear. The delay in milliseconds depends on the camera frame rate.</dd>
+                        </div>
+                        <div>
+                            <dt>Next test</dt>
+                            <dd>Try short and long pinches at several frame rates. Compare missed gestures, unwanted events and response time.</dd>
+                        </div>
+                    </dl>
+                </article>
+                <article class="experiment" id="studio-ai" aria-labelledby="studio-ai-title">
+                    <span class="section-num-tag">07 / Forecasting · Fictional usage</span>
+                    <h2 id="studio-ai-title">GVA Studio AI</h2>
+                    <p>How many sheets of photo paper might a studio need next week? This forecasting prototype compares two simple estimates before using either for supply planning.</p>
+                    <p class="tech">Python · NumPy · Rolling forecasts</p>
+                    <div class="views" aria-label="Output images" role="group">
+                        <a href="studio-ai-01-result.png" data-alt="Paper use over eight weeks ranges from 90 to 135 sheets per week.">Demand history</a>
+                        <a href="studio-ai-02-comparison.png" data-alt="The three-week average has an error of 6.25 sheets versus 12.5 for repeating last week.">Forecast error</a>
+                    </div>
+                    <a class="result-image" href="studio-ai-01-result.png" target="_blank" rel="noopener" title="Open full-size image">
+                        <img src="studio-ai-01-result.png" width="1280" height="704" alt="Paper use over eight weeks ranges from 90 to 135 sheets per week." loading="lazy">
+                    </a>
+                    <p class="finding"><strong>Key finding</strong>The three-week average reduces mean absolute error from 12.5 to 6.25 sheets. For week five it predicts 115 sheets against 105 used, while repeating week four predicts 135.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" download href="studio-ai.ipynb">Download notebook (.ipynb) ↓</a>
+                        <a class="btn btn-outline save-image" download href="studio-ai-01-result.png">Save image ↓</a>
+                    </div>
+                    <h3>Inside the project</h3>
+                    <dl class="project-notes">
+                        <div>
+                            <dt>Input data</dt>
+                            <dd>Eight fictional weeks of paper use, ranging from 90 to 135 sheets. Weeks five through eight serve as the evaluation period.</dd>
+                        </div>
+                        <div>
+                            <dt>Method</dt>
+                            <dd>Predict each week using only earlier observations. Compare last week’s usage with the average of the previous three weeks. Measure each error in sheets and average its absolute value across the four predictions.</dd>
+                        </div>
+                        <div>
+                            <dt>Limitations</dt>
+                            <dd>Four fictional test weeks cannot establish how a real studio would perform during holidays or busy seasons. This prototype has not been deployed.</dd>
+                        </div>
+                        <div>
+                            <dt>Next test</dt>
+                            <dd>Test both forecasts on anonymous weekly totals collected with permission. Include current stock and delivery time before estimating a reorder quantity.</dd>
+                        </div>
+                    </dl>
+                </article>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer" id="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div>
+                    <span class="footer-brand">GVA_</span>
+                    <span>Jeevanantham K · AI &amp; Data Science Lab</span>
+                </div>
+                <div>
+                    <span>PYTHON • JUPYTER</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -102,19 +102,9 @@ The concept explores:
 
 ---
 
-### AI & Machine Learning Experiments
+### AI & Data Science Lab
 
-Academic and personal implementations covering topics such as:
-
-* Breadth-First Search
-* Depth-First Search
-* Minimax
-* N-Queens
-* Bayesian Networks
-* Hidden Markov Models
-* Artificial Neural Networks
-* Convolutional Neural Networks
-* Heuristic Search
+The [lab](public/projects/ai-lab/index.html) includes the colour palette app and six notebook experiments on studio sales, blur detection, movie recommendations, Tamil-English sentiment, gesture controls and paper demand. Each project includes its method, results, limitations, charts and a downloadable notebook.
 
 ---
 
