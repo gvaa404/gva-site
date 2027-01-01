@@ -34,6 +34,7 @@
 
     <script src="/js/theme.js"></script>
     <script src="/js/navigation.js" defer></script>
+    <script src="demo.js" defer></script>
     <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/css/style.css">
 </head>
@@ -127,18 +128,26 @@
             <div class="container">
                 <div class="section-grid">
                     <aside class="section-aside">
-                        <span class="section-num-tag">DEMO / V2.1 PREVIEW</span>
-                        <h2 class="section-main-title" id="demo-heading">Three tracks from a playlist</h2>
-                        <p class="section-summary-text">I selected items 5 to 7 to check that the counter starts at 1 and the filenames keep their original numbers.</p>
+                        <span class="section-num-tag">DEMO / V2.1</span>
+                        <h2 class="section-main-title" id="demo-heading">From search to playback</h2>
+                        <p class="section-summary-text">In this Windows recording, I search YouTube in the terminal, choose 1080p and open the saved video from download history.</p>
                     </aside>
                     <div class="section-body">
                         <figure>
-                            <video width="1246" height="852" controls playsinline muted preload="none" poster="downloader.png" aria-label="Silent walkthrough of three selected playlist items" src="playlist.mp4"></video>
-                            <figcaption>9 seconds · Output from a local test clip. The counter reaches 3/3 and the summary shows three audio files. <a href="downloader.png">Open terminal screenshot</a></figcaption>
+                            <video id="downloader-demo" width="1138" height="640" controls playsinline preload="metadata" poster="demo-poster.jpg" aria-labelledby="demo-heading" aria-describedby="demo-caption" src="/linkedin-video.mp4">
+                                <a href="/linkedin-video.mp4">Watch the GVA Downloader recording</a>
+                            </video>
+                            <figcaption id="demo-caption">1 min 3 sec · Silent screen recording · <a href="/linkedin-video.mp4">Open full video</a></figcaption>
                         </figure>
-                        <ol class="demo-flow" aria-label="How it works"><li><span>Selected links</span></li><li><span>yt-dlp</span></li><li><span>FFmpeg</span></li><li><span>File history</span></li></ol>
-                        <p class="prose-text">After conversion, the app checks that each MP3 exists before it records the path. For a batch of links, Ctrl+C pauses the queue. Option 5 lets me retry the unfinished links.</p>
-                        <p class="demo-links"><a href="https://github.com/gvaa404/GVA_DOWNLOADER/tree/review/downloader-2-1#readme">Preview code and setup instructions ↗</a></p>
+                        <div class="demo-chapters" role="group" aria-label="Jump to a scene" hidden>
+                            <button type="button" data-time="12">0:12 Search</button>
+                            <button type="button" data-time="29">0:29 Quality</button>
+                            <button type="button" data-time="36">0:36 Download</button>
+                            <button type="button" data-time="48">0:48 History</button>
+                            <button type="button" data-time="55">0:55 Playback</button>
+                        </div>
+                        <p class="prose-text">The recording shows an earlier menu. In the current version, enter <code>0</code> to go back from a prompt or exit from the main menu.</p>
+                        <p class="demo-links"><a href="https://github.com/gvaa404/GVA_DOWNLOADER#readme">Code and setup instructions ↗</a> · <a href="playlist.mp4">Playlist example (0:09)</a> · <a href="downloader.png">Terminal screenshot</a></p>
                     </div>
                 </div>
             </div>
